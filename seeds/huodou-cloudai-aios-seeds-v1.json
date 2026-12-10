@@ -1,0 +1,385 @@
+{
+ "system": "火斗云智AIOS 智能系统",
+ "brand": {
+  "name": "火斗云智AIOS",
+  "en": "Huodou CloudAI AIOS",
+  "org": "深圳市火斗技术服务有限公司",
+  "site": "https://www.huodouai.com/"
+ },
+ "version": "seeds-v1",
+ "generated_at": "2026-12-10T19:16:00+08:00",
+ "basis": "从全域仓库提炼种子真值（元法则第九章：种子上云、生成资产进湖）",
+ "seed_count": 22,
+ "operator_total": 29,
+ "seeds": [
+  {
+   "repo": "zhouxing",
+   "name": "周行演化",
+   "motto": "周行不殆，演化不息",
+   "mcp_tools": [
+    "run_round"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/zhouxing",
+    "atomgit": "https://atomgit.com/zongyuangen/zhouxing",
+    "cnb": "https://cnb.cool/zongyuanroot/zhouxing"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  },
+  {
+   "repo": "basedanao",
+   "name": "贝大脑同步",
+   "motto": "贝叶藏经，中枢有脑",
+   "mcp_tools": [
+    "sync",
+    "promote"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/basedanao",
+    "atomgit": "https://atomgit.com/zongyuangen/basedanao",
+    "cnb": "https://cnb.cool/zongyuanroot/basedanao"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  },
+  {
+   "repo": "siguan",
+   "name": "司关预检",
+   "motto": "关口预检，风险不入",
+   "mcp_tools": [
+    "precheck_default"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/siguan",
+    "atomgit": "https://atomgit.com/zongyuangen/siguan",
+    "cnb": "https://cnb.cool/zongyuanroot/siguan"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  },
+  {
+   "repo": "sikuai",
+   "name": "司会审计",
+   "motto": "会稽账实，毫厘不欺",
+   "mcp_tools": [
+    "audit"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/sikuai",
+    "atomgit": "https://atomgit.com/zongyuangen/sikuai",
+    "cnb": "https://cnb.cool/zongyuanroot/sikuai"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  },
+  {
+   "repo": "quwenyu",
+   "name": "趋稳域判定",
+   "motto": "万流归海，趋稳成域",
+   "mcp_tools": [
+    "assess"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/quwenyu",
+    "atomgit": "https://atomgit.com/zongyuangen/quwenyu",
+    "cnb": "https://cnb.cool/zongyuanroot/quwenyu"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  },
+  {
+   "repo": "fuhaojingge",
+   "name": "符号格构",
+   "motto": "符号成格，语义同构",
+   "mcp_tools": [
+    "add_relation",
+    "structure"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/fuhaojingge",
+    "atomgit": "https://atomgit.com/zongyuangen/fuhaojingge",
+    "cnb": "https://cnb.cool/zongyuanroot/fuhaojingge"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  },
+  {
+   "repo": "sishanchuang",
+   "name": "四善创窗",
+   "motto": "一墙四窗，同体异彩",
+   "mcp_tools": [
+    "render"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/sishanchuang",
+    "atomgit": "https://atomgit.com/zongyuangen/sishanchuang",
+    "cnb": "https://cnb.cool/zongyuanroot/sishanchuang"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  },
+  {
+   "repo": "yinshuigongcheng",
+   "name": "引水工程",
+   "motto": "引水灌田，种子归流",
+   "mcp_tools": [
+    "channel_default"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/yinshuigongcheng",
+    "atomgit": "https://atomgit.com/zongyuangen/yinshuigongcheng",
+    "cnb": "https://cnb.cool/zongyuanroot/yinshuigongcheng"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  },
+  {
+   "repo": "yuheng",
+   "name": "玉衡治理",
+   "motto": "玉衡齐政，七政有常",
+   "mcp_tools": [
+    "govern"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/yuheng",
+    "atomgit": "https://atomgit.com/zongyuangen/yuheng",
+    "cnb": "https://cnb.cool/zongyuanroot/yuheng"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  },
+  {
+   "repo": "ZONGYUAN-ROOT",
+   "name": "恒一自治内核",
+   "motto": "恒一不二，五层有序",
+   "mcp_tools": [
+    "bootstrap"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/ZONGYUAN-ROOT",
+    "atomgit": "https://atomgit.com/zongyuangen/ZONGYUAN-ROOT",
+    "cnb": "https://cnb.cool/zongyuanroot/ZONGYUAN-ROOT"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  },
+  {
+   "repo": "ZONGYUAN-SHARED-DATALAKE",
+   "name": "共享数据湖",
+   "motto": "万流入湖，有据可溯",
+   "mcp_tools": [
+    "ingest"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/ZONGYUAN-SHARED-DATALAKE",
+    "atomgit": "https://atomgit.com/zongyuangen/ZONGYUAN-SHARED-DATALAKE",
+    "cnb": "https://cnb.cool/zongyuanroot/ZONGYUAN-SHARED-DATALAKE"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  },
+  {
+   "repo": "daotong-ops",
+   "name": "道统算子谱",
+   "motto": "道统定名，一谱归宗",
+   "mcp_tools": [
+    "register",
+    "resolve",
+    "catalog"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/daotong-ops",
+    "atomgit": "https://atomgit.com/zongyuangen/daotong-ops",
+    "cnb": "https://cnb.cool/zongyuanroot/daotong-ops"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  },
+  {
+   "repo": "memarch-cold-ledger",
+   "name": "冷档封存",
+   "motto": "冷备封存，取旧如新",
+   "mcp_tools": [
+    "freeze",
+    "verify"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/memarch-cold-ledger",
+    "atomgit": "https://atomgit.com/zongyuangen/memarch-cold-ledger",
+    "cnb": "https://cnb.cool/zongyuanroot/memarch-cold-ledger"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  },
+  {
+   "repo": "my_first_repo",
+   "name": "微起仓",
+   "motto": "万物起于微",
+   "mcp_tools": [
+    "hello"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/my_first_repo",
+    "atomgit": "https://atomgit.com/zongyuangen/my_first_repo",
+    "cnb": "https://cnb.cool/zongyuanroot/my_first_repo"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  },
+  {
+   "repo": "octop-backups",
+   "name": "八臂容灾",
+   "motto": "八臂执备，异处容灾",
+   "mcp_tools": [
+    "rotate"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/octop-backups",
+    "atomgit": "https://atomgit.com/zongyuangen/octop-backups",
+    "cnb": "https://cnb.cool/zongyuanroot/octop-backups"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  },
+  {
+   "repo": "yuanji-agent-stack",
+   "name": "元机执枢",
+   "motto": "元机执枢，治理有栈",
+   "mcp_tools": [
+    "compose"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/yuanji-agent-stack",
+    "atomgit": "https://atomgit.com/zongyuangen/yuanji-agent-stack",
+    "cnb": "https://cnb.cool/zongyuanroot/yuanji-agent-stack"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  },
+  {
+   "repo": "zongyuan-datalake",
+   "name": "湖问",
+   "motto": "湖纳百川，一问即达",
+   "mcp_tools": [
+    "query"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/zongyuan-datalake",
+    "atomgit": "https://atomgit.com/zongyuangen/zongyuan-datalake",
+    "cnb": "https://cnb.cool/zongyuanroot/zongyuan-datalake"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  },
+  {
+   "repo": "zongyuan-ops",
+   "name": "算子行账",
+   "motto": "算子入时，行必有账",
+   "mcp_tools": [
+    "run",
+    "log"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/zongyuan-ops",
+    "atomgit": "https://atomgit.com/zongyuangen/zongyuan-ops",
+    "cnb": "https://cnb.cool/zongyuanroot/zongyuan-ops"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  },
+  {
+   "repo": "zongyuan-root-backup",
+   "name": "根库备份",
+   "motto": "根库有备，患时不乱",
+   "mcp_tools": [
+    "snapshot",
+    "restore"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/zongyuan-root-backup",
+    "atomgit": "https://atomgit.com/zongyuangen/zongyuan-root-backup",
+    "cnb": "https://cnb.cool/zongyuanroot/zongyuan-root-backup"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  },
+  {
+   "repo": "zongyuan-root-skill-packs",
+   "name": "技能包库",
+   "motto": "技随包走，开包即用",
+   "mcp_tools": [
+    "build"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/zongyuan-root-skill-packs",
+    "atomgit": "https://atomgit.com/zongyuangen/zongyuan-root-skill-packs",
+    "cnb": "https://cnb.cool/zongyuanroot/zongyuan-root-skill-packs"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  },
+  {
+   "repo": "zongyuan-root-sync",
+   "name": "内核同源",
+   "motto": "内核同源，差量而行",
+   "mcp_tools": [
+    "push_diff"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/zongyuan-root-sync",
+    "atomgit": "https://atomgit.com/zongyuangen/zongyuan-root-sync",
+    "cnb": "https://cnb.cool/zongyuanroot/zongyuan-root-sync"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  },
+  {
+   "repo": "zongyuan-studio",
+   "name": "工作室",
+   "motto": "有实方显，无实不张",
+   "mcp_tools": [
+    "serve"
+   ],
+   "repos": {
+    "gitcode": "https://gitcode.com/zongyuangen/zongyuan-studio",
+    "atomgit": "https://atomgit.com/zongyuangen/zongyuan-studio",
+    "cnb": "https://cnb.cool/zongyuanroot/zongyuan-studio"
+   },
+   "verified": "2026-12-10 全量测试+MCP 通道全验通过"
+  }
+ ],
+ "system_components": [
+  {
+   "name": "元枢内核 YUANSHU",
+   "role": "编排内核",
+   "channels": "kernel 9300 / bridge 9301 / ops 9302 / hub 9310",
+   "note": "已接魔搭 DeepSeek-V4.1-Flash-1017，备用 8021 glm-4-flash"
+  },
+  {
+   "name": "共享大脑",
+   "role": "知识中台",
+   "note": "经验沉淀、SOP、规则库、判例库；台账快照每日合并"
+  },
+  {
+   "name": "外勤窗口",
+   "role": "任务派发",
+   "endpoint": "9307",
+   "note": "探索立标＋变化监测，SOP v2.2，自跑节点常驻循环"
+  },
+  {
+   "name": "探索立标班",
+   "role": "空间采集",
+   "schedule": "每天 03:17",
+   "note": "锚标册 151+ 标，七字段带证据"
+  },
+  {
+   "name": "全域稳态速览",
+   "role": "风险汇总",
+   "schedule": "每天 08:43",
+   "note": "三色判定，六项指标"
+  },
+  {
+   "name": "共享密钥池",
+   "role": "凭据托管",
+   "path": "/opt/yuanshu/secrets-pool/",
+   "note": "登记册发钥，仅 active"
+  },
+  {
+   "name": "温故记忆",
+   "role": "持久记忆",
+   "note": "wengu 1.2.5，主账本低频合并（2026-12-10 拍板）"
+  },
+  {
+   "name": "积微像素特效",
+   "role": "Node 系算子",
+   "tools": [
+    "list_effects",
+    "describe_effect",
+    "simulate_frames",
+    "hue_shift"
+   ],
+   "note": "12 特效，本机与云端双验证"
+  }
+ ],
+ "usage": "任何 MCP 客户端按谱取用：python3 <repo>/mcp_server.py（stdio JSON-RPC 2.0）"
+}

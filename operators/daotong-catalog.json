@@ -1,0 +1,61 @@
+{
+ "name": "daotong-operator-catalog",
+ "version": "1.0",
+ "generated_at": "2026-12-10T18:18:00+08:00",
+ "scope": "ZONGYUAN daotong operator suite (local convergence run)",
+ "repos_tested": 22,
+ "tests_all_pass": true,
+ "mcp_verified": 22,
+ "mcp_fail": [],
+ "operators": [
+  "zhouxing.run_round",
+  "basedanao.sync",
+  "basedanao.promote",
+  "siguan.precheck_default",
+  "sikuai.audit",
+  "quwenyu.assess",
+  "fuhaojingge.add_relation",
+  "fuhaojingge.structure",
+  "sishanchuang.render",
+  "yinshuigongcheng.channel_default",
+  "yuheng.govern",
+  "ZONGYUAN-ROOT.bootstrap",
+  "ZONGYUAN-SHARED-DATALAKE.ingest",
+  "daotong-ops.register",
+  "daotong-ops.resolve",
+  "daotong-ops.catalog",
+  "memarch-cold-ledger.freeze",
+  "memarch-cold-ledger.verify",
+  "my_first_repo.hello",
+  "octop-backups.rotate",
+  "yuanji-agent-stack.compose",
+  "zongyuan-datalake.query",
+  "zongyuan-ops.run",
+  "zongyuan-ops.log",
+  "zongyuan-root-backup.snapshot",
+  "zongyuan-root-backup.restore",
+  "zongyuan-root-skill-packs.build",
+  "zongyuan-root-sync.push_diff",
+  "zongyuan-studio.serve"
+ ],
+ "operator_total": 29,
+ "node_side": {
+  "repo": "jiwei",
+  "runtime": "node",
+  "tools": [
+   "list_effects",
+   "describe_effect",
+   "simulate_frames",
+   "hue_shift"
+  ],
+  "note": "verified 2026-11-30 local+cloud"
+ },
+ "mcp_usage": "python3 <repo>/mcp_server.py (stdio JSON-RPC 2.0: initialize / tools/list / tools/call)",
+ "brand": {
+  "name": "火斗云智AIOS",
+  "en": "Huodou CloudAI AIOS",
+  "org": "深圳市火斗技术服务有限公司",
+  "site": "https://www.huodouai.com/",
+  "note": "统一对外品牌，2026-12-10 用户拍板"
+ }
+}
