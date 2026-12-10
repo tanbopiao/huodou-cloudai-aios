@@ -5,7 +5,7 @@
 ## 一、覆盖范围（四类全纳）
 
 1. **对外窗口**：门面主页（yuanshu.huodouai.com）、内容站进化分身、闪应用、小红书小工具、各平台门面与收录页。
-2. **模块**：元枢内核五层编排、ath-gateway、璇玑、洛书、恒同账本、全域记忆层、共享大脑、任务台账、密钥池。
+2. **模块**：元枢内核五层编排、ath-gateway、璇玑、洛书、恒同账本、全域记忆层、共享大脑、任务台账、密钥池；AIOS 总装独立仓库（github.com/tanbopiao/huodou-cloudai-aios，2026-12-10 用户令纳入主进化）。
 3. **功能**：技能包（22 道统算子仓、zongyuan-root-skill-packs）、各分身（安全进化、内容站、深研、GEO）、用户技能（task-ledger-client、secret-pool-fetch 等）。
 4. **共建项目**：国资央企开源共建（Open-RAIL、forma 等）、对外参与的开源项目。
 
