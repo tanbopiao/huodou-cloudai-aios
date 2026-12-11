@@ -85,3 +85,9 @@ python3 seeds/mcp_server.py
 ## 致谢
 
 感谢开源社区在轻量智能体协议（MCP、A2A）与模型开源生态上的持续贡献，本体系的算子谱与治理方法从中受益。
+
+
+## Contact / 联系
+
+- Email: [195162494@qq.com](mailto:195162494@qq.com)
+- Website / 官网: [huodouai.com](https://www.huodouai.com)
